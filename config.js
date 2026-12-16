@@ -26,7 +26,7 @@ const COMMUNITY = {
       { lang: 'ar', name: 'English + العربية', mb: 325 },
       { lang: 'ru', name: 'English + Русский', mb: 311 },
     ],
-    playStoreUrl: '',
+    playStoreUrl: 'https://play.google.com/store/apps/details?id=com.elevenseals',
   },
 
   // your community links (Discord, YouTube, website, store pages...).

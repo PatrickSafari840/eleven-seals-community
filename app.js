@@ -426,7 +426,7 @@ function pageLinks() {
     h('p', { class: 'lead' }, links.length ? t('Meet other hunters, follow the news and tell us your stories.') : t('Our community channels open soon. Until then, play, share your hero card and send us your bug reports.')),
     h('div', { class: 'links' },
       h('a', { class: 'card', href: PLAY }, h('b', null, t('Play the game')), h('small', null, t('In your browser, on phone or computer'))),
-      h('a', { class: 'card', href: '#/download' }, h('b', null, t('Download for Android')), h('small', null, t('One download per language, before Google Play'))),
+      h('a', { class: 'card', href: '#/download' }, h('b', null, t('Download for Android')), h('small', null, COMMUNITY && COMMUNITY.android && COMMUNITY.android.playStoreUrl ? t('The Eleven Seals is on Google Play.') : t('One download per language, before Google Play'))),
       links.map(l => h('a', { class: 'card', href: l.url, target: '_blank', rel: 'noopener' }, h('b', null, tr(l.name)), h('small', null, tr(l.note || l.url)))),
       supportLink() && h('a', { class: 'card', href: supportLink(), target: '_blank', rel: 'noopener' }, h('b', null, t('Support the game')), h('small', null, t('help keep the game growing')))),
     h('section', { class: 'sec about' },
